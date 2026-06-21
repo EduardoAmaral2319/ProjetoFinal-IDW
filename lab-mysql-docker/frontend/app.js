@@ -7,7 +7,7 @@ const mensagem = document.getElementById('mensagem');
 const cancelarEdicaoBtn = document.getElementById('cancelar-edicao');
 
 // A nossa API está rodando na porta 3000
-const API_URL = 'http://localhost:3000/usuarios';
+const API_URL = '/usuarios';
 
 function mostrarMensagem(texto, erro = false) {
   mensagem.textContent = texto;
