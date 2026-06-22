@@ -6,7 +6,7 @@ const tabela = document.getElementById('usuarios-tabela');
 const mensagem = document.getElementById('mensagem');
 const cancelarEdicaoBtn = document.getElementById('cancelar-edicao');
 
-// A nossa API está rodando na porta 3000
+// A API está rodando na porta 3000
 const API_URL = '/usuarios';
 
 function mostrarMensagem(texto, erro = false) {
